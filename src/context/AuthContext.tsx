@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState } from 'react';
+import { createContext, useEffect, useState } from 'react';
 import type { ReactNode } from 'react';
 import { getAccessToken, setAccessToken, setRefreshToken, clearTokens, setAuthUser, getAuthUser } from '../services/tokenService';
 import { loginApi } from '../api/authApi';

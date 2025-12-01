@@ -2,10 +2,8 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { Suspense } from 'react';
 import LoginPage from '@/pages/LoginPage';
-import DashboardPage from '@/pages/DashboardPage';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import DashboardLayout from '@/pages/dashboard/dashboard-layout';
-import ProfilePage from '@/pages/ProfilePage';
 import MyTestPage from '@/pages/tests/MyTestsPage';
 import CreateTestPage from '@/pages/tests-create/TestCreatePage';
 import QuestionsPage from '@/pages/questions/QuestionsPage';

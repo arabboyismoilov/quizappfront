@@ -98,7 +98,6 @@ export default function SolveTestPage() {
     }
   }
 
-  const isAnswered = answers.some((a) => a.question === currentQuestion?.id)
   const currentAnswer = answers.find((a) => a.question === currentQuestion?.id)
 
   if (isLoading) {

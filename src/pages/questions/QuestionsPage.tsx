@@ -1,5 +1,3 @@
-"use client"
-
 import { useEffect, useState } from "react"
 import { Edit2, Plus, Trash2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -29,7 +27,7 @@ export default function QuestionsPage() {
   const { exec: fetchTests, data: tests = [], loading: isLoadingTests } = useApi(getMyTests)
   const { exec: fetchQuestions, data: questions = [], loading: isLoadingQuestions } = useApi(getTestQuestions)
   const { exec: execUpdateQuestion, loading: isSaving, error: updateQuestionError } = useApi(updateQuestion)
-  const { exec: execCreateQuestion, loading: isCreateSaving, error: createQuestionError } = useApi(createQuestion)
+  const { exec: execCreateQuestion, error: createQuestionError } = useApi(createQuestion)
   const { exec: execDeleteQuestion, error: deleteQuestionError } = useApi(deleteQuestion)
 
   const [selectedTestId, setSelectedTestId] = useState<string>("")

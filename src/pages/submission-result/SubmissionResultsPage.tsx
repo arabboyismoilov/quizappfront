@@ -4,16 +4,13 @@ import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { ChevronLeft, Check, X } from "lucide-react"
-import type { TestSubmissionDetails } from "@/api/types"
 import { useNavigate, useParams } from "react-router-dom"
-import { useToast } from "@/hooks/useToast"
 import { useApi } from "@/hooks/useApi"
 import { getSubmissioDetails } from "@/api/submissionApi"
 
 export default function SubmissionResultsPage() {
   const params = useParams()
   const navigate = useNavigate()
-  const { toast } = useToast()
 
   const submissionId = params.submissionId as string
 

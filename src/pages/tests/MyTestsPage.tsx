@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { Plus, Trash2, Edit2, User } from "lucide-react"
+import { Plus, Trash2, Edit2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
@@ -10,7 +10,7 @@ import { useToast } from "@/hooks/useToast"
 import { useMobile } from "@/hooks/useMobile"
 import { useApi } from "@/hooks/useApi"
 import { deleteTest, getMyTests, updateTest } from "@/api/testApi"
-import { data, Link } from "react-router-dom"
+import { Link } from "react-router-dom"
 import { ConfirmDialogWrapper } from "@/components/DeleteConfirmationDialog"
 
 export default function MyTestPage() {
